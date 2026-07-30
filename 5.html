@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Author" content="Ayush Joshi">
+    <title>Flex Box</title>
+    <link rel="stylesheet" href="" />
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Raleway:wght@100..900&display=swap");
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Raleway", sans-serif;
+            font-size: 16px;
+            background-color: white;
+            color: white;
+
+        }
+
+        section {
+            padding: 10px;
+        }
+
+        .box {
+            background-color: rgb(253, 99, 99);
+        }
+    </style>
+</head>
+
+<body>
+    <section class="box" style="height: 10vh">Header/NavBar</section>
+    <section class="fc" style="height: 80vh; background-color: white; display: flex; gap:20px;">
+    <main class="box" style="height: 150px; width: 200px;padding: 10px;background-color: rgb(126, 255, 149);">main-1</main>
+    <main class="box" style="height: 150px; width: 200px;padding: 10px;">main-2</main>
+</section>
+    <section class="box" style="height: 80vh; background-color: white;"></section>
+    <section class="box" style="position: absolute; bottom: 0; left: 0; height: 10vh; width: 100%;">
+        Footer
+    </section>
+    <script></script>
+</body>
+
+</html>

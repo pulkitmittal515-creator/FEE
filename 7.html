@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grid Layout Example</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        /* Main Container */
+        .container {
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            min-height: 100vh;
+        }
+
+        /* Header */
+        header {
+            background-color: #53f4fd;
+            color: black;
+            padding: 20px;
+            text-align: center;
+            font-size: 30px;
+            font-weight: bold;
+        }
+
+        /* Main Section */
+        main {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+            padding: 20px;
+            background-color: #f2f2f2;
+        }
+
+        /* Left Box */
+        .left-box {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        /* Right Box */
+        .right-box {
+            background-color: #4dabf7;
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 15px;
+        }
+
+        p {
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 600px) {
+
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            header,
+            footer {
+                font-size: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            My Website Header
+        </header>
+
+        <!-- Main -->
+        <main>
+
+            <div class="left-box">
+                <h2>Left Section</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Quisquam laboriosam ducimus, consectetur modi fugit animi
+                    deleniti iusto facilis optio aspernatur.
+                </p>
+            </div>
+
+            <div class="right-box">
+                <h2>Right Section</h2>
+                <p>
+                    lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam laboriosam ducimus, consectetur modi fugit animi deleniti iusto facilis optio aspernatur.
+                </p>
+            </div>
+
+        </main>
+
+        <!-- Footer -->
+        <footer>
+            © 2026 My Website | Footer Section
+        </footer>
+
+    </div>
+
+</body>
+
+</html>

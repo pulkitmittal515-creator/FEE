@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle, Rotated L with Large X</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: white;
+            /* White body */
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            margin: 40px auto;
+            width: 200px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* Circle */
+        .circle {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            border: 3px solid black;
+            background-color: transparent;
+        }
+
+        /* Rotated Inverted L (180°) */
+        .inverted-l {
+            width: 80px;
+            height: 80px;
+            position: relative;
+            margin-top: -3px;
+            /* ensures bottom of circle and L touch */
+            transform: rotate(180deg);
+            /* rotate L upside down */
+        }
+
+        .inverted-l::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 3px;
+            height: 80px;
+            background: black;
+        }
+
+        .inverted-l::after {
+            content: "";
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 80px;
+            height: 3px;
+            background: black;
+        }
+
+        /* Enlarged X inside L, moved more above halfway */
+        .x-shape {
+            width: 80px;
+            /* full width to match L */
+            height: 80px;
+            /* full height to match L */
+            position: absolute;
+            top: -30px;
+            /* moved further above halfway */
+            left: 0;
+        }
+
+        .x-shape::before,
+        .x-shape::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 50%;
+            width: 3px;
+            height: 100%;
+            background: black;
+            transform-origin: center;
+        }
+
+        .x-shape::before {
+            transform: rotate(45deg);
+        }
+
+        .x-shape::after {
+            transform: rotate(-45deg);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="circle"></div>
+        <div class="inverted-l">
+            <div class="x-shape"></div>
+        </div>
+    </div>
+</body>
+
+</html>

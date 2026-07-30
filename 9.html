@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Layout</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: black;
+            font-family: Arial, sans-serif;
+        }
+
+        .container {
+            width: 90%;
+            margin: 20px;
+            border: 2px solid white;
+        }
+
+        /* Header */
+
+        .header {
+            height: 80px;
+        }
+
+        .logo,
+        .links {
+            width: 50%;
+            height: 80px;
+            float: left;
+            border-right: 2px solid white;
+            border-bottom: 2px solid white;
+            color: white;
+            padding: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .links {
+            border-right: none;
+        }
+
+        /* Middle */
+
+        .middle {
+            height: 380px;
+            clear: both;
+            border-bottom: 2px solid white;
+            position: relative;
+        }
+
+        /* Top Rectangle */
+
+        .box1 {
+            width: 290px;
+            height: 120px;
+            background: #19b5ff;
+            color: white;
+            text-align: center;
+            line-height: 120px;
+            font-size: 22px;
+            font-weight: bold;
+
+            position: absolute;
+            top: 50px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Bottom Rectangle */
+
+        .box2 {
+            width: 290px;
+            height: 120px;
+            background: #19b5ff;
+            color: white;
+            text-align: center;
+            line-height: 120px;
+            font-size: 22px;
+            font-weight: bold;
+
+            position: absolute;
+            top: 190px;
+            left: 50%;
+            transform: translateX(-50%);
+        }
+
+        /* Footer */
+
+        .footer {
+            height: 80px;
+        }
+
+        .footer1,
+        .footer2 {
+            width: 50%;
+            height: 80px;
+            float: left;
+            border-right: 2px solid white;
+            color: white;
+            padding: 15px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .footer2 {
+            border-right: none;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <div class="header">
+            <div class="logo">Logo</div>
+            <div class="links">Links</div>
+        </div>
+
+        <!-- Middle -->
+        <div class="middle">
+
+            <div class="box1">
+                Bigger Rectangular Box
+            </div>
+
+            <div class="box2">
+                Bigger Rectangular Box
+            </div>
+
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="footer1">Footer1</div>
+            <div class="footer2">Footer2</div>
+        </div>
+
+    </div>
+
+</body>
+
+</html>

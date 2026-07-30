@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blue Body with White Box</title>
+    <style>
+        body {
+            margin: 0;
+            background-color: #1e90ff;
+            /* Blue body */
+            font-family: Arial, sans-serif;
+        }
+
+        .top-box {
+            background-color: white;
+            margin: 20px auto;
+            width: 80%;
+            height: 220px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+        }
+
+        .circle-container {
+            position: relative;
+            width: 300px;
+            /* enough space for overlap */
+            height: 120px;
+        }
+
+        .circle {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            border: 1px solid rgb(20, 20, 20);
+            background-color: transparent;
+            position: absolute;
+            top: 10px;
+            /* vertically centered */
+        }
+
+        .circle1 {
+            left: 50px;
+            /* left circle */
+        }
+
+        .circle2 {
+            left: 100px;
+            /* center circle overlaps both */
+        }
+
+        .circle3 {
+            left: 150px;
+            /* right circle */
+        }
+    </style>
+</head>
+
+<body>
+    <div class="top-box">
+        <div class="circle-container">
+            <div class="circle circle1"></div>
+            <div class="circle circle2"></div>
+            <div class="circle circle3"></div>
+        </div>
+    </div>
+</body>
+
+</html>

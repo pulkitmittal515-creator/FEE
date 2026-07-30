@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .box {
+            background-color: rgb(108, 249, 73);
+            color: rgb(14, 13, 13);
+            padding: 1rem;
+
+        }
+
+        
+
+        .gc {
+            display: grid;
+            gap: 0.5rem;
+            grid-template-columns: 150px 250px;
+            grid-template-rows: repeat(3, 150px);
+            place-content: center;
+        }
+
+        @media (min-width:767px) {
+
+
+
+
+            .gc {
+                grid-template-columns: 200px 200px 200px;
+                grid-template-rows: 200px 200px;
+            }
+        }
+
+        @media(max-width:1024px) {}
+    </style>
+</head>
+
+<body>
+    <section class="box" style="height: 10vh;">
+        <span style="font-size: 2.5rem; margin-right: 1rem;">&#9812</span>Header/Navbar
+    </section>
+    <section class="box gc" style="height: 80vh; background-color: aliceblue;">
+        <main class="box" id="m1">Content-1</main>
+        <main class="box" id="m2">Content-2</main>
+        <main class="box" id="m3">Content-3</main>
+        <main class="box" id="m4">Content-4</main>
+        <main class="box" id="m5">Content-5</main>
+        <main class="box" id="m6">Content-6</main>
+    </section>
+    <section class="box" style="height:10vh; ">
+        <span style="font-size: 1.5rem; margin-right: 1rem;">&#9776 footer</span>
+    </section>
+
+
+</body>
+
+</html>
